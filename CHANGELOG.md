@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.0a1](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.9.0a1) (2026-12-05)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/0.8.3a2...0.9.0a1)
+
+**Merged pull requests:**
+
+- feat\(locale\): require the name of Confucius in every intent [\#107](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/107) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.8.3a2](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.8.3a2) (2026-10-28)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/0.8.3a1...0.8.3a2)
@@ -500,10 +508,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/0.1.2...0.1.3a1)
 
-**Merged pull requests:**
-
-- fix:allow workshop 3.0.0 [\#10](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/10) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [0.1.2](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.1.2) (2024-10-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/V0.1.2...0.1.2)
@@ -519,10 +523,6 @@
 ## [0.1.2a1](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.1.2a1) (2024-10-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/V0.1.1...0.1.2a1)
-
-**Merged pull requests:**
-
-- pt-pt/translate [\#9](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/9) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [V0.1.1](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/V0.1.1) (2024-10-15)
 
