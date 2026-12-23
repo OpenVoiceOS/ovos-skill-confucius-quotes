@@ -60,7 +60,7 @@ def _capture(mc, text, session_id):
 @pytest.mark.timeout(300)
 @pytest.mark.parametrize("row", ROWS, ids=lambda r: r["utterance"])
 def test_m2v_gate(minicroft, row):
-    expected_intent = f"{SKILL_ID}:{row['intent_label']}"
+    expected_intent = (SKILL_ID, row["intent_label"])
     messages = _capture(minicroft, row["utterance"], f"m2v-{row['utterance']}")
 
     matched = [m for m in messages if m.msg_type == "ovos.intent.matched"]
@@ -68,9 +68,9 @@ def test_m2v_gate(minicroft, row):
         f"{row['utterance']!r}: expected ovos.intent.matched, got "
         f"{[m.msg_type for m in messages]!r}"
     )
-    names = [m.data.get("intent_name") for m in matched]
-    assert expected_intent in names, (
-        f"{row['utterance']!r}: expected intent_name {expected_intent!r}, got {names!r}"
+    intents = [(m.data["skill_id"], m.data["intent_name"]) for m in matched]
+    assert expected_intent in intents, (
+        f"{row['utterance']!r}: expected {expected_intent!r}, got {intents!r}"
     )
 
     speaks = [m for m in messages if m.msg_type in ("speak", "ovos.utterance.speak")]
