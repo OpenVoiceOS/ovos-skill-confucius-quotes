@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.0a2](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.9.0a2) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/0.9.0a1...0.9.0a2)
+
+**Merged pull requests:**
+
+- test: expect the bare intent name in ovos.intent.matched [\#114](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/114) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.9.0a1](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.9.0a1) (2026-12-05)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/0.8.3a2...0.9.0a1)
@@ -490,7 +498,6 @@
 **Merged pull requests:**
 
 - da-dk/translate [\#13](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/13) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-- de-de/translate [\#12](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/12) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.1.3](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.1.3) (2024-10-31)
 
@@ -499,10 +506,6 @@
 ## [V0.1.3](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/V0.1.3) (2024-10-31)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/compare/0.1.3a1...V0.1.3)
-
-**Merged pull requests:**
-
-- Release 0.1.3a1 [\#11](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/pull/11) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.1.3a1](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes/tree/0.1.3a1) (2024-10-31)
 
