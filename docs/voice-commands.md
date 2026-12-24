@@ -86,7 +86,9 @@ grep -c . locale/*/quote.dialog
 
 On a device with a graphical interface, the skill shows a portrait of Confucius.
 The spoken sentence is the caption.
-The skill releases the screen when the speech ends.
+The skill waits for the end of the speech for 15 seconds at most, and then releases the screen.
+ovos-workshop sets this limit.
+For a long quote, the speech can continue after the screen is released.
 
 ![Screenshot of a portrait of Confucius with a quote as the caption](../gui.png)
 
