@@ -1,28 +1,18 @@
-# Confucius Quotes Skill
+# Confucius Quotes
+<!-- agent-hint
+covers: the reading order of the documentation of the skill
+source: __init__.py, locale/
+generated: no
+verify: python3 docs/check_examples.py
+see: README.md, docs/voice-commands.md
+-->
 
-This OpenVoiceOS skill shares biographical facts and quotes from the philosopher Confucius.
+Ask your assistant about Confucius, and hear a saying, his dates or a short description.
 
-## Features
-- Speaks a quote from Confucius on request.
-- Answers questions about his life: when he was born, when he died, and where he lived.
-- On a device with a screen, shows a portrait of Confucius next to the spoken text.
-- Supports English, Portuguese, German, Danish, Spanish, Basque, Catalan, and French.
+The skill has 3 intents and 18 locales.
 
-## Install
-Install the skill with pip:
-```bash
-pip install ovos-skill-confucius-quotes
-```
+To start, [install the skill](../README.md#install) and say "tell me a confucius quote".
 
-## Usage
-Try these phrases with your assistant:
-- "Who is Confucius?"
-- "Tell me a quote from Confucius."
-- "When was Confucius born?"
-- "When did Confucius die?"
-- "Where did Confucius live?"
-
-## Technical details
-- Entry point: `ovos-skill-confucius-quotes.openvoiceos = ovos_skill_confucius_quotes:ConfuciusQuotesSkill`
-- Plugin type: `ovos.plugin.skill`
-- Source: [OpenVoiceOS/ovos-skill-confucius-quotes](https://github.com/OpenVoiceOS/ovos-skill-confucius-quotes)
+| Page | What you get there |
+| :--- | :--- |
+| [Voice commands](voice-commands.md) | The intents, the sentences for each, the languages and the screen |
