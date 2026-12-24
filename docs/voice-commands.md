@@ -42,7 +42,7 @@ The skill id is `ovos-skill-confucius-quotes.openvoiceos`.
 Each intent has a `.required` file that lists spellings of the name.
 An utterance with none of these words must not match the intent.
 The check needs ovos-workshop 9.10.0a1 or later, which sends the words to the intent engine.
-It also needs an engine that reads them, for example ovos-padatious 2.3.0a1 or ovos-m2v-pipeline 0.38.1a2, or a later release.
+It also needs an engine that reads them, for example ovos-padatious 2.3.0a1 or ovos-m2v-pipeline 0.38.0a1, or a later release.
 
 Some locales also have `.blacklist` files.
 An utterance with one of the phrases of such a file must not match that intent.

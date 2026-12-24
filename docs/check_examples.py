@@ -117,6 +117,13 @@ for intent, said in table(page.split("## Sentences")[1], "Intent"):
     for text in quoted(said):
         check(text in sentences("en-US", intent.strip("`")), f"sentences: {text!r} {intent}")
 
+# the example sentence in the opening of each page
+for name, text in (("index", index), ("voice-commands", page.split("## Sentences")[0])):
+    said = re.findall(r'[Ss]ay "([^"]+)"', text)
+    check(said, f"{name}: no example sentence")
+    for text in said:
+        check(text in sentences("en-US", "confucius_quote"), f"{name}: {text!r} is not a quote template")
+
 # languages
 for name, lang, said in table(page, "Language"):
     if said == "not supported":

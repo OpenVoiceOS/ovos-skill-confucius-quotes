@@ -36,6 +36,6 @@ python3 docs/check_examples.py           # after a change to the pages, the loca
 - Each golden file has rows for each intent, and each row contains a required word (`test_required_keywords.py`).
 - A golden or negative row is not a sentence that a template spells out (`test_golden_rows_are_held_out.py`).
 - In the locales of `TOPIC_SENTENCES`, a quote template spells out the question about a topic (same file).
-- A negative row reaches no intent of the skill (`test_golden_utterances.py`).
-- The golden test uses the m2v prototype pipeline. `pyproject.toml` sets `ovoscope_min_routing_rate = 0.8`.
+- A wrong route skips its test and counts as a misroute (`test_golden_utterances.py`). A wrong route is a golden row that misses its intent, or a negative row that reaches the skill.
+- The golden test uses the m2v prototype pipeline. The run fails when the routing rate is below the `ovoscope_min_routing_rate = 0.8` of `pyproject.toml`.
 - `locale/en-US` must exist (`.github/workflows/skill-check.yml`).
